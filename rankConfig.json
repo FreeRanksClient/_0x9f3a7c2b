@@ -79,31 +79,6 @@
       "useFunction": ""
     },
     {
-      "id": "hyper",
-      "show": true,
-      "bgColor": "#4f94f1",
-      "special": false,
-      "chatrank": [
-        "<span style=\"color: #4f94f1\">[</span>",
-        "<i class=\"fas fa-zap\" style=\"color: #4f94f1;\"></i>",
-        "<span style=\"color: #4f94f1\">HYPER] </span>"
-      ],
-      "menurank": [
-        "<i class=\"fas fa-zap\" style=\"color: #ffffff; font-size: 150%;\"></i>"
-      ],
-      "namerank": [
-        "<i class=\"fas fa-zap\" style=\"color: #4f94f1;\"></i>"
-      ],
-      "customClass": "bloxd-rank-hyper",
-      "nameTagRank": {
-        "icon": "zap",
-        "mainRGB": "#4f94f1",
-        "iconLibrary": "fas",
-        "iconShadowRGB": "#222a9f"
-      },
-      "useFunction": ""
-    },
-    {
       "id": "creator_level1",
       "show": true,
       "bgColor": "#ff7a30",
